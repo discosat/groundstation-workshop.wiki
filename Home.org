@@ -1,0 +1,45 @@
+** Website
+https://discosat.dk/index.php/2022/01/groundstation-workshop/
+
+** Location
+Air Lab
+IT University of Copenhagen
+Rued Langgaards Vej 7
+2300 København S
+Denmark
+
+** Program
+14.03.2022
+
+ - 0930 coffee
+ - 1000 introduction
+ - 1030 workshop session 1
+ - 1200 lunch
+ - 1230 workshop session 2
+ - 1400 coffee
+ - 1430 workshop session 3
+ - 1545 discussion
+ - 1600 close
+
+** Parking
+
+Parking is accessed from Rued Langaards Vej - please ask for a parking ticket.
+
+** Catering
+
+We will supply coffee and tea at the workshop breaks. Additional coffees can be collected from Analog cafe on the ground floor. Please mention you are part of the discosat workshop.
+
+Lunch can be purchased at the subsidised canteen.
+
+** Equipment
+
+Please bring a laptop
+
+** Network
+
+Please use the ITU-guest Wifi network or Eduroam.
+
+For ITU-guest please open your browser and enter your phone number at the network login page. You will be sent an access code valid for the day.
+
+** Documentation
+Please add documentation to this github wiki.  Create a github account [[https://github.com/join][here]].
