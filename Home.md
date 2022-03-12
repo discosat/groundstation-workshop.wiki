@@ -87,8 +87,6 @@ Create a Github account [here](https://github.com/join). Github uses markdown fo
 - Website <http://discosat.dk>
 - Slack channel <https://disco-network.slack.com/> [#mobilejordstationer](https://disco-network.slack.com/archives/C01RR1TJSJ1)
 
-- 
-
 
 
 
