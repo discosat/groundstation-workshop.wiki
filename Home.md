@@ -18,7 +18,12 @@ Air Lab
 IT University of Copenhagen  
 Rued Langgaards Vej 7  
 2300 København S  
-Denmark  
+Denmark 
+
+
+# Parking
+
+Parking is accessed from Rued Langaards Vej - please contact jucp at itu.dk for a parking ticket. 
 
 # Program
 
@@ -34,9 +39,6 @@ Denmark
 -   1545 discussion
 -   1600 close
 
-# Parking
-
-Parking is accessed from Rued Langaards Vej - please ask for a parking ticket.
 
 # Catering
 
