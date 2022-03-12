@@ -1,0 +1,67 @@
+# Website
+
+<https://discosat.dk/index.php/2022/01/groundstation-workshop/>
+
+# Location
+
+Air Lab
+IT University of Copenhagen  
+Rued Langgaards Vej 7  
+2300 København S  
+Denmark  
+
+# Program
+
+14.03.2022
+
+-   0930 coffee
+-   1000 introduction
+-   1030 workshop session 1
+-   1200 lunch
+-   1230 workshop session 2
+-   1400 coffee
+-   1430 workshop session 3
+-   1545 discussion
+-   1600 close
+
+# Parking
+
+Parking is accessed from Rued Langaards Vej - please ask for a parking ticket.
+
+# Catering
+
+We will supply coffee and tea at the workshop breaks. Additional coffees can be collected from Analog student run cafe on the ground floor. Please mention you are part of the discosat workshop.
+
+Lunch can be purchased at the canteen.
+
+# Equipment
+
+Please bring a laptop
+
+# Network
+
+Please use the **ITU-guest** Wifi network or **Eduroam**.
+
+For **ITU-guest** choose the network, then open your browser and enter your phone number at the network login page. You will be sent an access code valid for the day by sms.
+
+# Documentation
+
+We would like to use the workshop to begin a knowledge base on DISCOSAT related topics starting with ground stations. For this workshop we will try out using a github repository and wiki to generate documentation of the day.
+
+Please add documentation to this github wiki. Please add comments, clarifications, links or or other resources you find to any of the workshop activity pages. Feel free to start new pages as necessary.
+
+Create a Github account [here](https://github.com/join). Github uses markdown for formatting plain text and you can find out how to write text in markdown using this [style guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+
+# Resources
+
+- File archive <https://cloud.phys.au.dk/nextcloud/>
+- Website <http://discosat.dk>
+- Slack channel <https://disco-network.slack.com/> [#mobilejordstationer](https://disco-network.slack.com/archives/C01RR1TJSJ1)
+
+
+
+
+
+
+
+
