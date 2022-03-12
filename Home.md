@@ -39,6 +39,19 @@ Parking is accessed from Rued Langaards Vej - please contact jucp at itu.dk for 
 -   1545 discussion
 -   1600 close
 
+The day is structured in 3 workshop sessions and a number of topics. Try 2 or 3 different topics in the day in small groups.
+
+# Topics
+
+- Satellite tracking model with Paul Rosero
+- Satellite rotator operation with Julian Priest
+- Satellite antenna mounting with Jonas and Emil
+- Low cost satellite ground station with Eric Weiss
+- Basic SDR and demodulation with Sebastin Buettrich
+- Satellite observation with Julian Priest
+1. 1030
+2. 1211
+- Satellite dish link budgets exercise
 
 # Catering
 
@@ -58,7 +71,11 @@ For **ITU-guest** choose the network, then open your browser and enter your phon
 
 # Documentation
 
-We would like to use the workshop to begin a knowledge base on DISCOSAT related topics starting with ground stations. For this workshop we will try out using a github repository and wiki to generate documentation of the day.
+This is a hands on workshop and we would like to take the opportunity to begin a knowledge base on DISCOS ground station topics. 
+
+We have provided basic notes for each topic and activity, and would like you to extend this during the day.
+
+For this workshop we will try out using a github repository and wiki to generate documentation of the day.
 
 Please add documentation to this github wiki. Please add comments, clarifications, links or or other resources you find to any of the workshop activity pages. Feel free to start new pages as necessary.
 
@@ -70,8 +87,7 @@ Create a Github account [here](https://github.com/join). Github uses markdown fo
 - Website <http://discosat.dk>
 - Slack channel <https://disco-network.slack.com/> [#mobilejordstationer](https://disco-network.slack.com/archives/C01RR1TJSJ1)
 
-
-
+- 
 
 
 
